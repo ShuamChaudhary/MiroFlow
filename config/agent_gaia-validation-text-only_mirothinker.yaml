@@ -8,7 +8,7 @@ main_agent:
   prompt_class: MainAgentPrompt_GAIA
   llm: 
     provider_class: "MiroThinkerSGLangClient"
-    model_name: "MODEL_NAME"
+    model_name: "DUMMY_MODEL_NAME"
     async_client: true
     temperature: 0.3
     top_p: 0.95
@@ -45,7 +45,7 @@ sub_agents:
     prompt_class: SubAgentWorkerPrompt
     llm: 
       provider_class: "MiroThinkerSGLangClient"
-      model_name: "anthropic/claude-3.7-sonnet"
+      model_name: "DUMMY_MODEL_NAME"
       async_client: true
       temperature: 0.3
       top_p: 1.0
